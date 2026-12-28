@@ -1,23 +1,15 @@
 {
   "repository": "SFIT-IT-Labwork/Intelligent-Data-System-sem5",
   "defaultBranch": "main",
-  "updatedAtUTC": "2026-12-27T09:23:45.100901+00:00",
-  "updatedAtIST": "2026-12-27 14:53:45 IST",
+  "updatedAtUTC": "2026-12-28T06:37:49.271482+00:00",
+  "updatedAtIST": "2026-12-28 12:07:49 IST",
   "trafficStatus": "success",
   "trafficMetrics": {
     "availableDaysCount": 5,
     "isWindowComplete": true,
-    "windowStartDate": "2026-12-21",
-    "windowEndDate": "2026-12-25",
+    "windowStartDate": "2026-12-22",
+    "windowEndDate": "2026-12-26",
     "last5DaysRecords": [
-      {
-        "date": "2026-12-21",
-        "clones": 30,
-        "uniqueCloners": 14,
-        "views": 0,
-        "uniqueVisitors": 0,
-        "status": "Recorded"
-      },
       {
         "date": "2026-12-22",
         "clones": 28,
@@ -49,33 +41,41 @@
         "views": 1,
         "uniqueVisitors": 1,
         "status": "Recorded"
+      },
+      {
+        "date": "2026-12-26",
+        "clones": 17,
+        "uniqueCloners": 10,
+        "views": 0,
+        "uniqueVisitors": 0,
+        "status": "Recorded"
       }
     ],
-    "last5DaysTotalClones": 88,
+    "last5DaysTotalClones": 75,
     "last5DaysTotalViews": 9,
-    "last5DaysSumUniqueCloners": 46,
+    "last5DaysSumUniqueCloners": 42,
     "last5DaysSumUniqueVisitors": 3,
-    "last5DaysAvgUniqueClonersPerDay": 9.2,
+    "last5DaysAvgUniqueClonersPerDay": 8.4,
     "last5DaysAvgUniqueVisitorsPerDay": 0.6,
     "previous5DaysDates": [
-      "2026-12-16",
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ],
-    "previous5DaysTotalClones": 116,
+    "previous5DaysTotalClones": 142,
     "previous5DaysTotalViews": 12,
-    "cloneDifference": -28,
+    "cloneDifference": -67,
     "viewDifference": -3,
-    "cloneGrowthPercent": -24.1,
+    "cloneGrowthPercent": -47.2,
     "viewGrowthPercent": -25.0,
-    "recordedCumulativeClones": 1603,
+    "recordedCumulativeClones": 1620,
     "recordedCumulativeViews": 489,
-    "recordedCumulativeUniqueCloners": 862,
+    "recordedCumulativeUniqueCloners": 872,
     "recordedCumulativeUniqueVisitors": 88,
     "collectionStartedAt": "2026-10-21T17:40:57.149807+00:00",
-    "lastSuccessfulUpdate": "2026-12-27T09:23:45.100901+00:00"
+    "lastSuccessfulUpdate": "2026-12-28T06:37:49.271482+00:00"
   },
   "forksCount": 1,
   "supporters": [
